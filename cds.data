@@ -1,0 +1,48 @@
+PRAGMA foreign_keys = ON;
+
+-- Artists
+INSERT INTO artist (id, name) VALUES
+  (1, 'Lady Gaga'),
+  (2, 'The Weeknd'),
+  (3, 'Bad Bunny'),
+  (4, 'Sam Fender');
+
+-- CDs (all from 2025)
+INSERT INTO cd (id, artist_id, title, year) VALUES
+  (1, 1, 'Mayhem', 2025),
+  (2, 2, 'Hurry Up Tomorrow', 2025),
+  (3, 3, 'Debí Tirar Más Fotos', 2025),
+  (4, 4, 'People Watching', 2025);
+
+-- Tracks: Mayhem (Lady Gaga)
+INSERT INTO track (id, cd_id, title, track_no) VALUES
+  (1, 1, 'Disease', 1),
+  (2, 1, 'Abracadabra', 2),
+  (3, 1, 'Garden of Eden', 3),
+  (4, 1, 'Perfect Celebrity', 4),
+  (5, 1, 'Vanish Into You', 5);
+
+-- Tracks: Hurry Up Tomorrow (The Weeknd)
+INSERT INTO track (id, cd_id, title, track_no) VALUES
+  (6, 2, 'Without a Warning', 1),
+  (7, 2, 'Cry For Me', 2),
+  (8, 2, 'São Paulo', 3),
+  (9, 2, 'Society', 4),
+  (10, 2, 'Take Me Back To LA', 5);
+
+-- Tracks: Debí Tirar Más Fotos (Bad Bunny)
+INSERT INTO track (id, cd_id, title, track_no) VALUES
+  (11, 3, 'Nuevayol', 1),
+  (12, 3, 'Voy a Llevarte Pa'' PR', 2),
+  (13, 3, 'Baile Inolvidable', 3),
+  (14, 3, 'Perfumito Nuevo', 4),
+  (15, 3, 'Weltita', 5);
+
+-- Tracks: People Watching (Sam Fender)
+INSERT INTO track (id, cd_id, title, track_no) VALUES
+  (16, 4, 'People Watching', 1),
+  (17, 4, 'Nostalgia''s Lie', 2),
+  (18, 4, 'Chin Up', 3),
+  (19, 4, 'Wild Long Lie', 4),
+  (20, 4, 'Arm''s Length', 5);
+
